@@ -2,6 +2,19 @@
 
 > 최소한의 실험 언어. 모든 키워드는 **4바이트**.
 
+## Ubuntu/Linux에서 빌드 및 실행
+
+Ubuntu에서는 `build-essential`을 설치한 뒤 프로젝트 디렉터리에서 다음 명령을 실행합니다.
+
+```sh
+sudo apt update
+sudo apt install build-essential
+make
+./spl "demo (1).spl"
+```
+
+`./build.sh "demo (1).spl"` 명령으로 컴파일과 실행을 한 번에 할 수도 있습니다. 빌드 결과는 프로젝트 디렉터리에 네이티브 Linux 실행 파일 `spl`로 생성됩니다. 빌드 결과를 지우려면 `make clean`을 실행하세요.
+
 ## 1. 기본 규칙
 
 - 한 줄에 하나의 명령문
