@@ -1,9 +1,9 @@
 /*
  * spl.c  --  SPL (Sparse Pragmatic Language) interpreter
- * Standard: C99,  Compiler target: tdm-gcc (MinGW)
+ * Standard: C99; builds with GCC or Clang on Linux, macOS, and Windows.
  *
- * Build:  gcc -std=c99 -Wall -Wextra -o spl.exe spl.c
- * Run:    spl.exe script.spl
+ * Build:  cc -std=c99 -Wall -Wextra -o spl "spl (1).c"
+ * Run:    ./spl script.spl
  *
  * Supported keywords (every keyword is exactly 4 bytes):
  *   varm  varl  set_  add_  sub_  mul_  div_  mod_
